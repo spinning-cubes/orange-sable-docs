@@ -1,0 +1,6 @@
+site_name: OrangeSable API
+theme: readthedocs
+
+nav:
+  - Home: index.md
+  - API Reference: api-reference.md
