@@ -1,7 +1,7 @@
 # OrangeSable API Reference
 *Based on Protocol 4 of OrangeSable, subject to change.*
 
-# `main.registerBlock`
+## `main.registerBlock`
 ```javascript
 main.registerBlock({
     name: "block_name",
@@ -93,7 +93,7 @@ Can be one of the following (note that the dash is optional):
 
 
 
-# `main.include`
+## `main.include`
 ```javascript
 main.include(path);
 ```
@@ -105,7 +105,7 @@ The path to the file to include.
 
 
 
-# `main.registerDecoration`
+## `main.registerDecoration`
 ```javascript
 main.registerDecoration({
     node: 'block_name', 
